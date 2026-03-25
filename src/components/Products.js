@@ -6,15 +6,15 @@ function Products(){
   return (
     <div className="products-dom">
       <div className="product">
-        <img src={image1}></img>
+        <img src={image1} alt="Product description"></img>
         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Necessitatibus quisquam ad quaerat, consectetur dicta pariatur eius tempora sapiente ipsum? Cupiditate.</p>
       </div>
       <div className="product">
-        <img src={image2}></img>
+        <img src={image2} alt="Product description"></img>
         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Necessitatibus quisquam ad quaerat, consectetur dicta pariatur eius tempora sapiente ipsum? Cupiditate.</p>
       </div>
       <div className="product">
-        <img src={image3}></img>
+        <img src={image3} alt="Product description"></img>
         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Necessitatibus quisquam ad quaerat, consectetur dicta pariatur eius tempora sapiente ipsum? Cupiditate.</p>
       </div>
     </div>
